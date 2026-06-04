@@ -1,0 +1,12 @@
+{
+  "name": "Advanced Sales Program",
+  "description": "برنامج المبيعات المتطورة (Advanced Sales Program) - نظام نقاط بيع متكامل ومتطور لمستحضرات التجميل مع مزامنة سحابية ودعم باركود وتتبع جغرافي وصلاحيات متقدمة.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
